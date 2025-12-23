@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1766034934775,
+      "tag": "0000_jazzy_genesis",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1766035065082,
+      "tag": "0001_old_lenny_balinger",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1766042368105,
+      "tag": "0002_grey_cammi",
+      "breakpoints": true
+    }
+  ]
+}
